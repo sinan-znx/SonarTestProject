@@ -1,0 +1,15 @@
+C:\Users\MuhammedSinan\SonarTestProject\bin\Debug\net9.0\SonarTestProject.exe
+C:\Users\MuhammedSinan\SonarTestProject\bin\Debug\net9.0\SonarTestProject.deps.json
+C:\Users\MuhammedSinan\SonarTestProject\bin\Debug\net9.0\SonarTestProject.runtimeconfig.json
+C:\Users\MuhammedSinan\SonarTestProject\bin\Debug\net9.0\SonarTestProject.dll
+C:\Users\MuhammedSinan\SonarTestProject\bin\Debug\net9.0\SonarTestProject.pdb
+C:\Users\MuhammedSinan\SonarTestProject\obj\Debug\net9.0\SonarTestProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MuhammedSinan\SonarTestProject\obj\Debug\net9.0\SonarTestProject.AssemblyInfoInputs.cache
+C:\Users\MuhammedSinan\SonarTestProject\obj\Debug\net9.0\SonarTestProject.AssemblyInfo.cs
+C:\Users\MuhammedSinan\SonarTestProject\obj\Debug\net9.0\SonarTestProject.csproj.CoreCompileInputs.cache
+C:\Users\MuhammedSinan\SonarTestProject\obj\Debug\net9.0\SonarTestProject.sourcelink.json
+C:\Users\MuhammedSinan\SonarTestProject\obj\Debug\net9.0\SonarTestProject.dll
+C:\Users\MuhammedSinan\SonarTestProject\obj\Debug\net9.0\refint\SonarTestProject.dll
+C:\Users\MuhammedSinan\SonarTestProject\obj\Debug\net9.0\SonarTestProject.pdb
+C:\Users\MuhammedSinan\SonarTestProject\obj\Debug\net9.0\SonarTestProject.genruntimeconfig.cache
+C:\Users\MuhammedSinan\SonarTestProject\obj\Debug\net9.0\ref\SonarTestProject.dll
