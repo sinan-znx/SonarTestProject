@@ -1,0 +1,6 @@
+projectKey=dotnet-test-project
+serverUrl=http://135.235.32.252:9000
+serverVersion=25.11.0.114957
+dashboardUrl=http://135.235.32.252:9000/dashboard?id=dotnet-test-project
+ceTaskId=e9094590-38aa-4b02-bfdf-cc9221f9f4a5
+ceTaskUrl=http://135.235.32.252:9000/api/ce/task?id=e9094590-38aa-4b02-bfdf-cc9221f9f4a5

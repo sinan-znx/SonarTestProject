@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SonarTestProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+32bb513759cadb1f85bd4e4930ddee410848eba5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f42b8474a0c594bcd62d5e48e1c29a0fbb733ea6")]
 [assembly: System.Reflection.AssemblyProductAttribute("SonarTestProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SonarTestProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

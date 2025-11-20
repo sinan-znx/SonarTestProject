@@ -1,0 +1,1 @@
+UR?C:\Users\MuhammedSinan\SonarTestProject\SonarTestProject.csproj¢net9.0òCSharp13

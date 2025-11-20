@@ -1,0 +1,96 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.0"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1763659280000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "dotnet-test-project"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "C:\\Users\\MuhammedSinan\\SonarTestProject\\.sonarqube\\out\\.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "C:\\Users\\MuhammedSinan\\SonarTestProject"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "C:\\Users\\MuhammedSinan\\SonarTestProject"
+    },
+    {
+      "key": "sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "004D214D-AA1F-4C44-9B04-36C3356E4DFB"
+    },
+    {
+      "key": "004D214D-AA1F-4C44-9B04-36C3356E4DFB.sonar.projectKey",
+      "value": "dotnet-test-project:004D214D-AA1F-4C44-9B04-36C3356E4DFB"
+    },
+    {
+      "key": "004D214D-AA1F-4C44-9B04-36C3356E4DFB.sonar.projectName",
+      "value": "SonarTestProject"
+    },
+    {
+      "key": "004D214D-AA1F-4C44-9B04-36C3356E4DFB.sonar.projectBaseDir",
+      "value": "C:\\Users\\MuhammedSinan\\SonarTestProject"
+    },
+    {
+      "key": "004D214D-AA1F-4C44-9B04-36C3356E4DFB.sonar.working.directory",
+      "value": "C:\\Users\\MuhammedSinan\\SonarTestProject\\.sonarqube\\out\\.sonar\\mod0"
+    },
+    {
+      "key": "004D214D-AA1F-4C44-9B04-36C3356E4DFB.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "004D214D-AA1F-4C44-9B04-36C3356E4DFB.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "004D214D-AA1F-4C44-9B04-36C3356E4DFB.sonar.sources",
+      "value": "C:\\Users\\MuhammedSinan\\SonarTestProject\\Program.cs,C:\\Users\\MuhammedSinan\\SonarTestProject\\README.md,C:\\Users\\MuhammedSinan\\SonarTestProject\\obj\\project.assets.json,C:\\Users\\MuhammedSinan\\SonarTestProject\\obj\\SonarTestProject.csproj.nuget.dgspec.json,C:\\Users\\MuhammedSinan\\SonarTestProject\\bin\\Debug\\net9.0\\SonarTestProject.deps.json,C:\\Users\\MuhammedSinan\\SonarTestProject\\bin\\Debug\\net9.0\\SonarTestProject.runtimeconfig.json,C:\\Users\\MuhammedSinan\\SonarTestProject\\obj\\Debug\\net9.0\\SonarTestProject.sourcelink.json"
+    },
+    {
+      "key": "004D214D-AA1F-4C44-9B04-36C3356E4DFB.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\MuhammedSinan\\SonarTestProject\\.sonarqube\\out\\0"
+    },
+    {
+      "key": "004D214D-AA1F-4C44-9B04-36C3356E4DFB.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\MuhammedSinan\\SonarTestProject\\.sonarqube\\out\\0\\Issues.json"
+    },
+    {
+      "key": "004D214D-AA1F-4C44-9B04-36C3356E4DFB.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\MuhammedSinan\\SonarTestProject\\.sonarqube\\out\\0\\Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://135.235.32.252:9000"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}
